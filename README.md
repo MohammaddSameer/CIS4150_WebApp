@@ -37,3 +37,6 @@ A small, deterministic system under test (SUT) for the CIS*4150 group project on
 Use this **correct version** as the known baseline, then create **separate, controlled buggy variants** rather than hiding multiple bugs inside the main code. Run the same test sets against each variant. Record detected bugs, false positives, test execution success, fixes, and token usage.
 
 The supplied demo is not a full authentication or booking system. This is deliberate; the goal is reliable GUI testing rather than building a production service.
+
+<img width="1897" height="1060" alt="image" src="https://github.com/user-attachments/assets/71033d20-467b-43a8-9852-8acc397ba8f4" />
+
